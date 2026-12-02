@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "projects": [
+    {
+      "id": "campaign-atlas",
+      "releasesRepo": "rapark14/campaign-atlas",
+      "category": "Foundry VTT"
+    },
+    {
+      "id": "campaign-hearth",
+      "releasesRepo": "rapark14/campaign-hearth",
+      "category": "Foundry VTT"
+    },
+    {
+      "id": "campaign-ledger",
+      "releasesRepo": "rapark14/campaign-ledger",
+      "category": "Foundry VTT"
+    },
+    {
+      "id": "campaign-professions",
+      "releasesRepo": "rapark14/campaign-professions",
+      "category": "Foundry VTT"
+    },
+    {
+      "id": "character-builder",
+      "releasesRepo": "rapark14/character-builder",
+      "category": "Foundry VTT"
+    },
+    {
+      "id": "custom-sheets",
+      "releasesRepo": "rapark14/custom-sheets",
+      "category": "Foundry VTT"
+    },
+    {
+      "id": "house-rules-engine",
+      "releasesRepo": "rapark14/house-rules-engine",
+      "category": "Foundry VTT"
+    }
+  ]
+}
