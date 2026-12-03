@@ -35,6 +35,11 @@
       "id": "house-rules-engine",
       "releasesRepo": "rapark14/house-rules-engine",
       "category": "Foundry VTT"
+    },
+    {
+      "id": "table-tidy",
+      "releasesRepo": "rapark14/table-tidy",
+      "category": "Foundry VTT"
     }
   ]
 }
