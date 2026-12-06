@@ -40,6 +40,11 @@
       "id": "table-tidy",
       "releasesRepo": "rapark14/table-tidy",
       "category": "Foundry VTT"
+    },
+    {
+      "id": "campaign-icons",
+      "releasesRepo": "rapark14/campaign-icons",
+      "category": "Foundry VTT"
     }
   ]
 }
