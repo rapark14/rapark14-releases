@@ -50,6 +50,11 @@
       "id": "campaign-status-rings",
       "releasesRepo": "rapark14/campaign-status-rings",
       "category": "Foundry VTT"
+    },
+    {
+      "id": "campaign-desk",
+      "releasesRepo": "rapark14/campaign-desk-releases",
+      "category": "Apps"
     }
   ]
 }
