@@ -45,6 +45,11 @@
       "id": "campaign-icons",
       "releasesRepo": "rapark14/campaign-icons",
       "category": "Foundry VTT"
+    },
+    {
+      "id": "campaign-status-rings",
+      "releasesRepo": "rapark14/campaign-status-rings",
+      "category": "Foundry VTT"
     }
   ]
 }
